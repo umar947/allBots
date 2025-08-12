@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Bu saytda eng zamonaviy sun'iy intelektlar joylashgan. Bun eng zo'r sayt">
+  <meta name="keywords" content="suniy inyelekt AI ai искусственный Интеллектуал   ">
+  <title>AllTopBots</title>
+
+  <link rel="apple-touch-icon" sizes="180x180" href="./Libs/favicon/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="./Libs/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="./Libs/favicon/favicon-16x16.png">
+  <link rel="manifest" href="./Libs/favicon/site.webmanifest">
+
+  <link rel="stylesheet" href="Libs/reset.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.0.1/css/bootstrap-grid.min.css"
+    integrity="sha512-Aa+z1qgIG+Hv4H2W3EMl3btnnwTQRA47ZiSecYSkWavHUkBF2aPOIIvlvjLCsjapW1IfsGrEO3FU693ReouVTA=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@100..900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Rubik+Vinyl&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+
+<style>
+  .loader {
+    width: 50px;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    border: 8px solid #514b82;
+    animation:
+      l20-1 0.8s infinite linear alternate,
+      l20-2 1.6s infinite linear;
+  }
+
+  @keyframes l20-1 {
+    0% {
+      clip-path: polygon(50% 50%, 0 0, 50% 0%, 50% 0%, 50% 0%, 50% 0%, 50% 0%)
+    }
+
+    12.5% {
+      clip-path: polygon(50% 50%, 0 0, 50% 0%, 100% 0%, 100% 0%, 100% 0%, 100% 0%)
+    }
+
+    25% {
+      clip-path: polygon(50% 50%, 0 0, 50% 0%, 100% 0%, 100% 100%, 100% 100%, 100% 100%)
+    }
+
+    50% {
+      clip-path: polygon(50% 50%, 0 0, 50% 0%, 100% 0%, 100% 100%, 50% 100%, 0% 100%)
+    }
+
+    62.5% {
+      clip-path: polygon(50% 50%, 100% 0, 100% 0%, 100% 0%, 100% 100%, 50% 100%, 0% 100%)
+    }
+
+    75% {
+      clip-path: polygon(50% 50%, 100% 100%, 100% 100%, 100% 100%, 100% 100%, 50% 100%, 0% 100%)
+    }
+
+    100% {
+      clip-path: polygon(50% 50%, 50% 100%, 50% 100%, 50% 100%, 50% 100%, 50% 100%, 0% 100%)
+    }
+  }
+
+  @keyframes l20-2 {
+    0% {
+      transform: scaleY(1) rotate(0deg)
+    }
+
+    49.99% {
+      transform: scaleY(1) rotate(135deg)
+    }
+
+    50% {
+      transform: scaleY(-1) rotate(0deg)
+    }
+
+    100% {
+      transform: scaleY(-1) rotate(-135deg)
+    }
+  }
+</style>
+
+<body>
+
+  <!-- loader -->
+  <div class="preloader">
+    <div class="loader"></div>
+  </div>
+  <!-- header-starting -->
+  <header>
+    <nav>
+      <div class="container">
+        <div class="row d-lg-flex align-items-center justify-content-between  sayt qilib beraman razrabotka sayta">
+          <div class="col-lg-auto">
+            <h1>AllTopBots- <span>saytiga xush kelibsiz!!!</span></h1>
+          </div>
+          <div class="col-lg-auto">
+            <img src="./images/OIP.jpg" alt="">
+          </div>
+        </div>
+      </div>
+      <button><i class="fa-solid fa-arrow-up"></i></button>
+    </nav>
+  </header>
+
+
+  <!-- section-starting -->
+
+  <section class="search">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-12 ">
+          <h6> Qidiruv Bo'limi</h6>
+        </div>
+      </div>
+      <div class="row align-items-center">
+        <div class="col-lg-6">
+          <div class="search-box">
+            <ul>
+              <li>
+                <a href="#Site">Bu sayt nimalarga qodir</a>
+              </li>
+              <li>
+                <a href="#Murojat">Murojat</a>
+              </li>
+              <li>
+                <a href="#AllBots">Hamma botlar</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="search-box2">
+            <input type="text" placeholder="Ozingizga kerakli Bot nomini yozing">
+            <div class="All-Bots-Search">
+              <p id="p1">1.chat-gpt</p>
+              <br><br>
+              <p id="p2">2.jasper</p>
+              <br><br>
+              <p id="p3">3.jenny</p>
+              <br><br>
+              <p id="p4">4.tome</p>
+              <br><br>
+              <p id="p5">5.murf</p>
+              <br><br>
+              <p id="p6">6.heygen</p>
+              <br><br>
+              <p id="p7">7.fireflies</p>
+              <br><br>
+              <p id="p8">8.synthesia</p>
+              <br><br>
+              <p id="p9">9.dall-e-2</p>
+              <br><br>
+              <p id="p10">10.repurpose10</p>
+            </div>
+            <i class="fa fa-magnifying-glass"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- main-starting -->
+
+  <main>
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-10" id="Site">
+          <div class="center-info">
+            <h2>Bu sayt nimalarga qodir!</h2>
+            <p>Bu saytda barcha eng zamonaviy sun'iy intelektlar mavjud. Bu saytda hamma zanonaviy sun'iy intelektlar
+              toplangan. (chat-gpt, jasper-AI, Tome). </p>
+          </div>
+          <div class="murojat" id="Murojat">
+            <h3>Agar sizga ham sifatli, tez va arzon narxlarga sayt kerak bolsa <br>
+              <a href="https://t.me/umar140809"> <i class="fa-brands fa-telegram"></i> Telegram uchun murojat:
+                @umar140809</a> <br>
+              <a href="tel:998998883050"> <i class="fa fa-phone"></i>Tel uchun murojat: 99 888-30-50</a>
+            </h3>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- section-starting -->
+
+  <section class="AllBots" id="AllBots">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-12">
+          <h1> AllTopBots-<span>zamonaviy sun'iy intelektlar</span></h1>
+        </div>
+      </div>
+      <div class="row justify-content-between align-items-center">
+        <div class="col-lg-5">
+          <div class="left-box">
+            <p>Rasmni ustiga bosing bot manziliga borish uchun</p>
+            <a href="https://chatgpt.com/"><img src="./images/1681039084chatgpt-icon.webp"
+                alt="chat-gpt chat-gpt-logo искусственный Интеллектуал  razrabotka sayta"></a>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="right-box">
+            <h2>Bot Nomi: Chat-GPT</h2>
+            <p id="p1">🧠 Ta'lim va rivojlanish
+              O'quvchilar va talabalar: Har qanday fan bo'yicha tushuntirish, referatlar, maqolalar yozish yoki uy
+              vazifasida yordam.
+              Dasturchilar: Kodingizni tahlil qilish, yangi texnologiyalarni o'rganishda yordam va maslahatchi bo'lish.
+              Til o'rganuvchilar: Yangi tillarni o'rganish, grammatikani tushuntirish va mashqlarni bajarishda yordam.
+              <br><br>
+              🌟 Ijodiy yordam
+              Yozuvchilar va ijodkorlar: Hikoya, she'r yoki boshqa ijodiy asarlar yozishda yordam berish.
+              Dizaynerlar: Vizual kontseptlar, ranglar kombinatsiyasi va interfeys dizayni bo'yicha maslahat.
+              <br><br>
+              🛠 Texnik yordam
+              IT mutaxassislari: Dasturiy ta'minot va texnik muammolarni hal qilishga ko'maklashish.
+              Biznes egalari: Loyihalarni boshqarish, marketing strategiyalarini ishlab chiqish va veb-saytlar
+              yaratishda yordam.
+              <br><br>
+              🫂 Shaxsiy maslahatchi
+              Hayotiy muammolarni tahlil qilish, stressni boshqarish bo'yicha maslahat va motivatsion
+              qo'llab-quvvatlash.
+              <br><br>
+              🔍 Qidiruv va tahlil
+              Har qanday mavzu bo'yicha tadqiqotlar o'tkazish va batafsil hisobotlar tayyorlash.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="row justify-content-between align-items-center">
+        <div class="col-lg-5">
+          <div class="left-box jasper-AI">
+            <p>Rasmni ustiga bosing bot manziliga borish uchun</p>
+            <a href="https://www.jasper.ai/"><img src="./images/Без названия (1).png"
+                alt="jasper-AI  jasper-AI-logo"></a>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="right-box">
+            <h2>Bot Nomi: JASPER-AI</h2>
+            <p id="p2">
+              1. Tez va samarali yozuvlar
+              Jasper AI foydalanuvchilarga tezda yuqori sifatli matn yaratishga yordam beradi. Bu sizga vaqtni tejash
+              imkonini beradi va yozish jarayonini soddalashtiradi. Odatda, bu jarayonni amalga oshirish uchun soatlar
+              talab etiladi, lekin Jasper AI bu jarayonni bir necha daqiqaga qisqartiradi.
+              <br><br>
+              2. Kontentni moslashtirish
+              Jasper AI sizga blog postlari, marketing matnlarini, ijtimoiy tarmoqlarda e'lonlar va boshqa turdagi
+              kontentlarni yaratishga yordam beradi. Ularning har biri uchun turli shablonlar va yozish uslublari
+              mavjud.
+              <br><br>
+              3. SEO optimallashtirish
+              Jasper AI SEO (Search Engine Optimization) uchun ham optimallashtirish qobiliyatiga ega. U
+              foydalanuvchilarga veb-saytlar yoki bloglar uchun SEO-ga moslashtirilgan matnlarni yaratishga yordam
+              beradi. Bu esa veb-saytning izlanish tizimlarida yuqori o'rinlarda ko'rinishiga yordam beradi.
+              <br><br>
+              4. Ijodiy yordam
+              Jasper AI yaratish uchun maslahatlar berishi, hikoyalar, she'rlar yoki reklama matnlarini yozish kabi
+              ijodiy jarayonlarda yordam beradi. Shuningdek, u yozuvchilar, marketologlar va biznes egalariga reklama
+              kampaniyalari uchun takliflar keltiradi.
+              <br><br>
+              5. Maqsadga yo'naltirilgan tavsiyalar
+              Jasper AI foydalanuvchilarga kontentni yaxshilash, matnni qisqartirish yoki kengaytirish uchun turli
+              tavsiyalar va qoidalar beradi. U xato va takrorlanishlarni aniqlashga ham yordam beradi.
+              <br><br>
+              6. Til va madaniyatni tushunish
+              Jasper AI bir nechta tillarda ishlash imkoniyatiga ega. U, shuningdek, turli madaniy kontekstlarni
+              tushunish orqali kontentni yanada aniq va maqsadga muvofiq qilishga yordam beradi.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="row justify-content-between align-items-center">
+        <div class="col-lg-5">
+          <div class="left-box jasper-AI">
+            <p>Rasmni ustiga bosing bot manziliga borish uchun</p>
+            <a href="https://jenni.ai/"><img src="./images/th.jpg" alt="Jenny-AI  Jenny-AI logo"></a>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="right-box">
+            <h2>Bot Nomi: Jenny Ai</h2>
+            <p id="p3">
+              1. Ta'lim va o'qitish
+              Talabalarga yordam: Matematika, til o'rganish yoki boshqa fanlardan tushunmovchiliklarni tushuntirish.
+              Resurslarni topish: Kitob, maqola yoki manbalarni tavsiya qilish.
+              Dasturlash: Kod yozishda yordam berish, xatolarni topish va tushuntirish.
+              <br><br>
+              2. Ish unumdorligini oshirish
+              Ish jarayonlari: Hujjatlarni avtomatlashtirish, ma'lumotlarni tahlil qilish va takliflar berish.
+              Kod yozish: Tez va samarali dasturlash bo‘yicha yechimlar taklif qilish.
+              Rejalashtirish: Kalendar tuzish, vaqtni boshqarishga oid maslahatlar.
+              <br><br>
+              3. Shaxsiy rivojlanish
+              Maslahatlar: Kundalik hayot, sog‘liq, sport yoki o‘z-o‘zini rivojlantirish bo‘yicha fikrlar.
+              O'rganish: Yangi til, dasturlash yoki ko'nikmalarni o'rganish bo'yicha yordam.
+              <br><br>
+              4. Savdo va biznes
+              Mijozlarga xizmat: Savollarga javob beradigan va oddiy xizmatlarni bajaradigan virtual yordamchi.
+              Marketing: Reklama yozish, strategiyalarni tahlil qilish yoki mijozlar bilan aloqa qilishda yordam.
+              <br><br>
+              5. Sog'liqni saqlash
+              Ma'lumot berish: Tibbiy mavzular haqida umumiy tushuntirish.
+              Maqsadlar qo‘yish: Mashq rejasi yoki ovqatlanish bo‘yicha maslahat.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="row justify-content-between align-items-center">
+        <div class="col-lg-5">
+          <div class="left-box jasper-AI">
+            <p>Rasmni ustiga bosing bot manziliga borish uchun</p>
+            <a href="https://tome.app/"><img src="./images/загрузка (1).jpg" alt="Tome Ai Tome Ai logo"></a>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="right-box">
+            <h2>Bot Nomi: Tome</h2>
+            <p id="p4">
+              1. Taqdimotlar yaratishni osonlashtirish
+              Tezkor yaratuvchi: Tome AI matn yoki g‘oyalarni qabul qilib, ular asosida zamonaviy va jozibali
+              taqdimotlarni avtomatik yaratadi.
+              Professional dizayn: Dizayn bo‘yicha bilimga ega bo‘lmagan foydalanuvchilar ham sifatli taqdimotlar
+              yaratishi mumkin.
+              <br><br>
+              2. Vaqtni tejash
+              Qo'lda slaydlar tayyorlashga ketadigan vaqtni sezilarli darajada qisqartiradi.
+              Yangi g‘oyalarni vizual tarzda tezkor ifodalash imkonini beradi.
+              <br><br>
+              3. Yaratilish jarayonini optimallashtirish
+              AI yordamida takliflar: Taqdimotni qiziqarli qilish uchun kreativ g‘oyalar, interaktiv elementlar va
+              moslashtirilgan dizaynlar taklif qiladi.
+              Kontentni to‘ldirish: Taqdimot uchun kerakli ma'lumotlarni izlash, qisqa va tushunarli qilib yozishda
+              yordam beradi.
+              <br><br>
+              4. Keng qo‘llanilish imkoniyati
+              Ta'lim: O‘qituvchilar dars materiallarini tayyorlashda foydalanishi mumkin.
+              Biznes: Strategiya yoki hisobotlar taqdimotlarini tayyorlashda samarali vosita.
+              Startaplar: Investorlarga prezentatsiya qilish uchun professional materiallar tayyorlash.
+              <br><br>
+              5. Ijobiy foydalanuvchi tajribasi
+              Intuitiv interfeys va oson sozlash imkoniyatlari bilan yangi foydalanuvchilar uchun ham qulay.
+              Foydalanuvchi xohishlariga mos ravishda maxsus shablonlar yoki dizaynlar yaratish.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="row justify-content-between align-items-center">
+        <div class="col-lg-5">
+          <div class="left-box jasper-AI">
+            <p>Rasmni ustiga bosing bot manziliga borish uchun</p>
+            <a href="https://murf.ai/"><img src="./images/загрузка (2).jpg" alt="Murf Ai Murf Ai logo"></a>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="right-box">
+            <h2>Bot Nomi: Murf Ai</h2>
+            <p id="p5">
+              1. Professional sifatli ovoz yaratish
+              Tovushlarning xilma-xilligi: Murf AI turli tillarda, urgularda va ovoz ohanglarida ovoz yaratadi.
+              Tabiiy ovoz: Yaratuvchi ovozlar insoniy ohangda bo‘lib, reklama, ta’lim va video loyihalar uchun mos
+              keladi.
+              <br><br>
+              2. Vaqt va xarajatlarni tejash
+              An’anaviy ovoz yozish studiyalariga ehtiyojni kamaytiradi.
+              Matnni ovozga aylantirish bir necha daqiqa ichida amalga oshiriladi, bu katta hajmdagi loyihalar uchun
+              ideal.
+              <br><br>
+              3. Ovozli kontent yaratishda qo‘llanilishi
+              Video va reklama: Mahsulot taqdimotlari, marketing kampaniyalari uchun ovoz.
+              Ta’lim: E-learning kurslari uchun interaktiv ovozli materiallar yaratish.
+              Podkastlar: Podkast epizodlari uchun professional ovozlar yaratish.
+              <br><br>
+              4. Har kim uchun qulay foydalanish
+              Texnik bilim talab qilmaydi: Oddiy interfeys tufayli ovoz yaratish jarayoni juda oson.
+              Ko'p tillilik: Murf AI turli tillarda va urgularda ovoz taklif qilgani uchun global auditoriya bilan
+              ishlashni osonlashtiradi.
+              <br><br>
+              5. Yangi imkoniyatlar yaratish
+              Nogironligi bo‘lgan odamlar uchun: Ovoz bilan ishlashga qodir bo‘lmaganlar uchun kontent yaratish
+              vositasi.
+              Freelancer va kichik bizneslar: Reklama va videolarni arzon narxda sifatli ovoz bilan boyitish imkonini
+              beradi.
+              <br><br>
+              6. Soha bo‘yicha qo‘llanilishi
+              Media va ko‘ngilochar soha: Reklama, animatsiya va filmlar uchun ovoz.
+              O‘yinlar: Video o‘yin qahramonlari uchun ovozlar.
+
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="row justify-content-between align-items-center">
+        <div class="col-lg-5">
+          <div class="left-box jasper-AI">
+            <p>Rasmni ustiga bosing bot manziliga borish uchun</p>
+            <a href="https://www.heygen.com/"><img src="./images/загрузка (3).jpg" alt="heygen AI Heygen Ai logo"></a>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="right-box">
+            <h2>Bot Nomi: Heygen Ai</h2>
+            <p id="p6">
+              1. Matndan videoga aylantirish
+              Avatarlardan foydalanish: Heygen AI sizning matningizni professional ko‘rinishdagi insoniy avatarlar
+              orqali jonli video shakliga keltiradi.
+              Tabiiy ohang: Ovozlar va yuz ifodalari insoniylikni aks ettiradi.
+              <br><br>
+              2. Vaqt va resurslarni tejash
+              Video yaratish uchun maxsus suratga olish studiyasi yoki aktyor kerak emas.
+              Loyihalar bir necha daqiqada tayyor bo‘ladi, bu katta vaqtni tejaydi.
+              <br><br>
+              3. Keng qamrovli qo‘llanilishi
+              Ta’lim: Onlayn darslar, treninglar va interaktiv kurslar uchun vizual materiallar yaratish.
+              Marketing: Reklama va mahsulot taqdimotlari uchun video kontent ishlab chiqish.
+              Ichki aloqa: Korxonalar ichidagi xabarlar va ko‘rsatmalarni tez va samarali yetkazish.
+              <br><br>
+              4. Ko‘p tillilik va lokalizatsiya
+              Heygen AI turli tillarda videolar yaratadi, bu esa global auditoriyaga murojaat qilishni osonlashtiradi.
+              Matnni bir tildan boshqasiga o‘girib, o‘sha tilga moslab ovoz va aksentni moslashtiradi.
+              <br><br>
+              5. Kreativ imkoniyatlarni kengaytirish
+              Kichik biznes va startaplar uchun: Kam xarajat bilan yuqori sifatli vizual kontent yaratish.
+              Freelancerlar uchun: Heygen AI dizaynerlar va kontent yaratuvchilarning ish jarayonini soddalashtiradi.
+              <br><br>
+              6. Nogironlik va qiyinchiliklarni kamaytirish
+              Videoda ishtirok etish imkoniga ega bo‘lmagan odamlar uchun professional ko‘rinishdagi avatarlar orqali
+              taqdimot qilish imkonini beradi.
+              Qulay interfeys tufayli texnik bilimga ega bo‘lmagan foydalanuvchilar ham foydalanishi mumkin.
+              <br><br>
+              7. Yangi texnologiyalarni qo‘llash
+              Sun’iy intellekt yuz animatsiyasi: Avatarlar yuz harakatlarini va ifodalarni tabiiy ko‘rinishda aks
+              ettiradi.
+              Ovozni moslash: Video ovozini mijoz talabiga moslashtirish imkoniyati.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="row justify-content-between align-items-center">
+        <div class="col-lg-5">
+          <div class="left-box jasper-AI">
+            <p>Rasmni ustiga bosing bot manziliga borish uchun</p>
+            <a href="https://fireflies.ai/"><img src="./images/загрузка (4).jpg"
+                alt="fireflies AI fireflies Ai logo"></a>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="right-box">
+            <h2>Bot Nomi: fireflies</h2>
+            <p id="p7">
+              1. Uchrashuvlarni yozib olish va transkriptsiya qilish
+              Avtomatik yozuv: Onlayn uchrashuv yoki suhbatlarni yozib olib, matnga aylantiradi.
+              Aniq transkriptsiya: Yozuvlarni aniqlik bilan hujjatlashtiradi, bu esa muhim ma’lumotlarni qayta ko‘rib
+              chiqishni osonlashtiradi.
+              <br><br>
+              2. Vaqtni tejash
+              Uchrashuv davomida qo‘lda yozuv qilishga ehtiyoj qolmaydi.
+              Muhim joylarni izlab vaqt yo‘qotmasdan, kerakli qismni matndan topish mumkin.
+              <br><br>
+              3. Oson almashish va hamkorlik
+              Transkriptsiyalarni ulashish: Yozuvlarni hamkasblar bilan bo‘lishish va muhokama qilishni osonlashtiradi.
+              Jamoaviy ish: Hamkorlar uchrashuv yozuvlarini ko‘rib, o‘z takliflarini qo‘shishi mumkin.
+              <br><br>
+              4. Integratsiya imkoniyati
+              Ko‘p platformalar bilan ishlash: Zoom, Microsoft Teams, Google Meet kabi vositalar bilan osongina
+              integratsiyalanadi.
+              Produktivlik vositalari: Trello, Slack, va Asana kabi platformalar bilan ulanish imkoniyati mavjud.
+              <br><br>
+              5. Muhim nuqtalarni belgilash
+              Tahliliy imkoniyatlar: Muhim qarorlar, savollar va vazifalarni avtomatik aniqlash.
+              Kalit so‘zlar qidiruvi: Matndan muhim so‘zlar va iboralarni tezda topish.
+              <br><br>
+              6. Hujjatlarni avtomatlashtirish
+              Uchrashuv xulosalari: Suhbatlardan xulosa yaratish va vazifalarni belgilash.
+              Hisobotlar yaratish: Har bir uchrashuv bo‘yicha batafsil hisobotlarni avtomatik ravishda tayyorlash.
+              <br><br>
+              7. Yangi imkoniyatlar yaratish
+              Masofaviy ishlovchilar uchun: Masofadan ishlaydigan jamoalar uchun uchrashuvlarni yozib olib, barcha
+              a’zolar xabardor bo‘lishini ta’minlaydi.
+              Nogironligi bo‘lgan shaxslar uchun: Yozuvlarni matnga aylantirib, eshitish qobiliyati cheklangan shaxslar
+              uchun qulaylik yaratadi.
+              <br><br>
+              8. Ish jarayonlarini optimallashtirish
+              Yaxshilangan eslatmalar: Muhim vazifalarni avtomatik ravishda belgilaydi.
+              Fokusni saqlash: Uchrashuv vaqtida faqat muhokamaga e’tibor qaratish imkonini beradi.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="row justify-content-between align-items-center">
+        <div class="col-lg-5">
+          <div class="left-box jasper-AI">
+            <p>Rasmni ustiga bosing bot manziliga borish uchun</p>
+            <a href="https://www.synthesia.io/"><img src="./images/OIP (1).jpg"
+                alt=" synthesia AI synthesia Ai logo"></a>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="right-box">
+            <h2>Bot Nomi: Synthesia</h2>
+            <p id="p8">
+              1. Matndan videoga aylantirish
+              Matnni insoniy ovoz bilan ifodalangan va animatsiyalangan avatar orqali videoga aylantiradi.
+              Videolar sifatli va professional ko‘rinishda bo‘ladi.
+              <br><br>
+              2. Ko‘p tillilik qo‘llab-quvvatlovi
+              Synthesia 120 dan ortiq til va aksentlarni qo‘llab-quvvatlaydi.
+              Global auditoriyaga moslashtirilgan kontent yaratish imkoniyatini beradi.
+              <br><br>
+              3. Vaqt va xarajatlarni tejash
+              Aktyorlar, kameralar yoki maxsus video tahrir dasturlari kerak emas.
+              Videolarni bir necha daqiqada yaratish imkoniyati mavjud.
+              <br><br>
+              4. Keng qo‘llanilishi
+              Biznes: Mahsulot taqdimotlari, trening videolari yoki marketing kampaniyalari uchun ishlatiladi.
+              Ta’lim: Interaktiv darslar va onlayn kurslar uchun vizual material yaratish.
+              Ichki kommunikatsiya: Korxonalar uchun xabarlar va yangiliklarni yetkazish.
+              <br><br>
+              5. Qulay interfeys
+              Har kim uchun oddiy va tushunarli interfeys.
+              Hech qanday texnik bilim talab qilmaydi.
+              <br><br>
+              6. Kreativ imkoniyatlar
+              Avatarlarni moslashtirish: Logotip yoki korxona brendiga mos vizual uslublar yaratish.
+              Videolarga matn, rasm, grafik elementlarni qo‘shish.
+              <br><br>
+              7. Insoniy tajriba bilan o‘zaro aloqa
+              Synthesia avatarlarining mimika va tana harakatlari insoniylikni aks ettiradi, bu esa kontentni yanada
+              samimiy qiladi.
+              Ovoz ohanglari tabiiy va jonli.
+              <br><br>
+              8. Tahlil qilish va o‘zgartirish imkoniyati
+              Tayyorlangan videoni qayta ishlash va xohlagancha moslashtirish mumkin.
+              Platformada oson o‘zgartirish va yangilash imkoni mavjud.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="row justify-content-between align-items-center">
+        <div class="col-lg-5">
+          <div class="left-box jasper-AI">
+            <p>Rasmni ustiga bosing bot manziliga borish uchun</p>
+            <a href="https://openai.com/index/dall-e-2/"><img src="./images/th (1).jpg"
+                alt=" dall-e-2 AI dall-e-2 Ai logo"></a>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="right-box">
+            <h2>Bot Nomi: dall-e-2</h2>
+            <p id="p9">
+              1. Kreativ va noyob tasvirlar yaratish
+              Matndan tasvir yaratish: Har qanday tasavvurni, jumladan realistik yoki fantaziyaga oid tasvirlarni matnli
+              so‘rov orqali yaratadi.
+              Ko‘p qirralilik: Rasmlarning uslubi, ranglari va kompozitsiyasini aniqlashga imkon beradi.
+              <br><br>
+              2. Rassomlik va dizayn sohasida yordam
+              Professional dizayn: Grafik dizaynerlar yoki rassomlar uchun yangi g‘oyalar va ilhom manbai.
+              Prototip yaratish: Mahsulot dizayni uchun tezkor kontseptlarni ishlab chiqish.
+              <br><br>
+              3. Marketing va reklama
+              Unikal vizual kontent: Reklama materiallari yoki ijtimoiy tarmoq postlari uchun noyob tasvirlar yaratish.
+              Brendlash: Logotiplar yoki mahsulot vizualarini ijodiy tarzda ishlab chiqish.
+              <br><br>
+              4. Ta'lim va ilm-fan
+              Vizual tushuntirish: Murakkab mavzularni o‘quvchilar uchun osonroq tushuntirishga yordam beradigan
+              grafikalar yaratish.
+              Ilmiy vizualizatsiya: Fikrlash yoki ilmiy konseptlarni grafik ko‘rinishda tasvirlash.
+              <br><br>
+              5. O‘yinlar va animatsiya
+              Personajlar va muhitlar yaratish: O‘yinlarda ishlatiladigan unikal qahramonlar, muhitlar yoki boshqa
+              elementlarni tez yaratish.
+              Ijodkorlikni oshirish: Konseptual san’atni amalga oshirishda yordam.
+              <br><br>
+              6. Arzon va tezkor ijod
+              Sarflarni kamaytirish: An'anaviy rassomlik yoki dizayn xizmatlariga ketadigan xarajatlarni kamaytiradi.
+              Tezkorlik: Tasvirlarni bir necha daqiqada yaratadi, bu vaqtni sezilarli darajada tejaydi.
+              <br><br>
+              7. Ko‘p funksionallik
+              Fotosuratlarni o‘zgartirish: Mavjud tasvirlarni tahrirlash yoki ularga yangi elementlar qo‘shish
+              imkoniyati.
+              Variantlarni yaratish: Bir mavzuni bir nechta ijodiy variantda tasvirlash.
+              <br><br>
+              8. Kimlar uchun foydali?
+              Ijodkorlar: San’atkorlar, grafik dizaynerlar, illyustratorlar.
+              Tadbirkorlar: Reklama kampaniyalari va brend imidji ustida ishlaydiganlar.
+              Talabalar va o‘qituvchilar: Vizual taqdimotlar uchun noyob grafikalar yaratish.
+              O‘yin va kino sohasi mutaxassislari: Kontseptual tasvirlar va ssenariyga mos muhitlarni ishlab chiqish.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="row justify-content-between align-items-center">
+        <div class="col-lg-5">
+          <div class="left-box jasper-AI">
+            <p>Rasmni ustiga bosing bot manziliga borish uchun</p>
+            <a href="https://www.toolpilot.ai/products/repurpose"><img src="./images/th (2).jpg"
+                alt=" repurpose AI repurpose Ai logo"></a>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="right-box">
+            <h2>Bot Nomi: repurpose10</h2>
+            <p id="p10">
+              1. Kontentni qayta ishlash
+              Mavjud video, audio yoki matnli kontentni qayta ishlaydi va uni turli formatlarda taqdim etadi (masalan,
+              podkastlardan qisqa videolar yaratish).
+              Platformalararo moslashuvchanlik: TikTok uchun yaratilgan videoni Instagram yoki YouTube Shorts uchun
+              optimallashtiradi.
+              <br><br>
+              2. Avtomatlashtirilgan jarayonlar
+              Integratsiya: TikTok, Instagram, YouTube, LinkedIn, Facebook, va boshqalar bilan integratsiya qilinadi.
+              Jarayonlarni avtomatlashtirish: Har bir kontentni qayta yuklash yoki tahrir qilishga vaqt sarflashning
+              hojati yo‘q — vosita hammasini avtomatik ravishda bajaradi.
+              <br><br>
+              3. Vaqt va kuchni tejash
+              Bir marta kontent yaratib, uni bir nechta platformalarda foydalanish imkonini beradi.
+              Marketing jarayonlarini tezlashtiradi va samaradorlikni oshiradi.
+              <br><br>
+              4. Keng ko‘lamli qo‘llanilish
+              Podkastlar: Podkast epizodlarini qisqa kliplarga aylantirib, ijtimoiy tarmoqlarda targ‘ib qilish.
+              Videolar: Videolarni turli formatlarga moslashtirish va turli platformalarda tarqatish.
+              Bloglar: Matnli bloglarni vizual kontent yoki audio materialga aylantirish.
+              <br><br>
+              5. Ko‘rinishni oshirish
+              Kontentingizni bir nechta platformalarda nashr qilish orqali brendingizning auditoriyasini kengaytiradi.
+              Har bir platforma uchun mos kontent formatini taqdim etadi.
+              <br><br>
+              6. Ijodkorlar va biznes egalari uchun imkoniyatlar
+              Freelancerlar: Mijozlar uchun avtomatlashtirilgan kontent repurposing xizmatlarini taklif qilish.
+              Tadbirkorlar: Minimal xarajat bilan marketingni kuchaytirish.
+              Ta’lim sohasi: Kurs va treninglarni qisqa ko‘rinishlarga aylantirib, kengroq auditoriyaga
+              yetkazish.
+              <br><br>
+              7. Platformalar bilan moslashuv
+              TikTok, Instagram Reels, YouTube Shorts, LinkedIn, Facebook, va hatto podkast platformalariga avtomatik
+              yuklash imkoniyati.
+              Har bir platforma uchun maxsus sozlamalar: videoning hajmi, uzunligi va formatini avtomatik moslashtiradi.
+              <br><br>
+              8. Kichik biznes va ijodkorlar uchun qulaylik
+              Katta resurslarga ega bo‘lmagan kichik jamoalar yoki individual ijodkorlar o‘z kontentlarini samarali
+              ravishda tarqatishi mumkin.
+              Mavjud resurslardan maksimal darajada foydalanishni ta’minlaydi.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="Libs/js/jquery.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+
+</html>

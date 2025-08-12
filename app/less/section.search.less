@@ -1,0 +1,105 @@
+section.search {
+    width: 100%;
+    background-color: #fff;
+    margin: 100px 0px;
+
+
+    h6 {
+        font-size: 35px;
+        text-align: center;
+        margin-bottom: 50px;
+        font-weight: 800;
+        color: #EA2B1F;
+    }
+
+    ul {
+        display: flex;
+        justify-content: start;
+        gap: 15px;
+        align-items: center;
+        margin-bottom: 320px;
+
+        li {
+            overflow-y: hidden;
+
+            a {
+                font-size: 20px;
+                color: black;
+                cursor: pointer;
+
+                &::after {
+                    content: ''; // Simvol yoki matn qo'shish
+                    display: block;
+                    width: 100%;
+                    height: 2px;
+                    transform: translateY(50px);
+                    background-color: #3C153B;
+                }
+
+
+
+                &::before {
+                    content: ''; // Simvol yoki matn qo'shish
+                    display: block;
+                    width: 100%;
+                    height: 2px;
+                    transform: translateY(-50px);
+                    background-color: #3C153B;
+                }
+
+                &:hover::after {
+                    transition: .5s all;
+                    transform: translateY(0);
+                }
+
+                &:hover::before {
+                    transition: .5s all;
+                    transform: translateY(0);
+                }
+            }
+
+        }
+    }
+
+    div.search-box2 {
+        width: 100%;
+        background-color: #fff;
+        position: relative;
+
+        i {
+            position: absolute;
+            top: 15px;
+            right: 30px;
+            font-size: 25px;
+            color: black;
+            cursor: pointer;
+        }
+
+        input {
+            width: 100%;
+            padding: 20px 0px;
+            padding-left: 10px;
+            border-radius: 20px;
+            background-color: transparent;
+            border: 2px solid #2E4052;
+
+            &::placeholder {
+                font-size: 16px;
+                font-weight: 500;
+                color: black;
+            }
+        }
+
+        .All-Bots-Search {
+            width: 100%;
+            height: 100%;
+            text-align: center;
+            margin-top: 40px;
+
+            p {
+                cursor: pointer;
+                display: none;
+            }
+        }
+    }
+}

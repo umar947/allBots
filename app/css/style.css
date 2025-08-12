@@ -1,0 +1,574 @@
+header {
+  width: 100%;
+}
+
+header nav {
+  background-color: #355070;
+  padding: 20px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 20px;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  position: relative;
+}
+
+header nav h1 {
+  text-transform: uppercase;
+  color: white;
+  font-weight: 700;
+  font-size: 35px;
+  line-height: 20px;
+  word-spacing: 2px;
+  letter-spacing: 2px;
+}
+
+header nav img {
+  width: 250px;
+  height: 150px;
+  margin-right: 10px;
+}
+
+header nav button {
+  position: fixed;
+  bottom: 50px;
+  right: 50px;
+  width: 60px;
+  height: 60px;
+  border: 2px solid #355070;
+  border-radius: 50%;
+  background-color: #355070;
+  display: none;
+  color: white;
+  font-size: 20px;
+}
+
+main {
+  width: 100%;
+  margin-top: 50px;
+}
+
+main div.center-info {
+  max-width: 400px;
+  max-height: 400px;
+  padding: 20px;
+  border-radius: 5px;
+  margin: auto;
+  text-align: center;
+  background-color: #f2f2f2;
+}
+
+main div.center-info h2 {
+  font-weight: 700;
+  color: black;
+  font-size: 25px;
+  margin-bottom: 20px;
+}
+
+main div.center-info p {
+  font-weight: 700;
+  color: black;
+  font-size: 20px;
+  line-height: 25px;
+}
+
+main div.murojat {
+  max-width: 600px;
+  max-height: 600px;
+  padding: 20px;
+  border-radius: 12px;
+  margin: auto;
+  margin-top: 60px;
+  text-align: center;
+  background-color: #F18805;
+}
+
+main div.murojat h3 {
+  font-weight: 700;
+  color: black;
+  font-size: 25px;
+  color: #392B58;
+  line-height: 35px;
+}
+
+main div.murojat h3 a i {
+  display: inline-block;
+  margin-right: 10px;
+}
+
+section.AllBots {
+  width: 100%;
+  margin-top: 100px;
+}
+
+section.AllBots h1 {
+  height: 50px;
+  font-size: 30px;
+  text-align: center;
+  margin-bottom: 100px;
+  background-color: #355070;
+  border-radius: 18px;
+  color: white;
+  font-weight: 900;
+  padding: 10px 0px;
+}
+
+section.AllBots div.left-box {
+  width: 60%;
+  height: 100%;
+  background-color: #fff;
+  border: 2px solid #D1462F;
+  padding: 20px;
+  -webkit-transition: -webkit-transform 0.8s ease;
+  transition: -webkit-transform 0.8s ease;
+  -o-transition: transform 0.8s ease;
+  transition: transform 0.8s ease;
+  transition: transform 0.8s ease, -webkit-transform 0.8s ease;
+  border-radius: 12px;
+  position: relative;
+  cursor: -webkit-grab;
+  cursor: grab;
+}
+
+section.AllBots div.left-box a {
+  cursor: -webkit-grab;
+  cursor: grab;
+}
+
+section.AllBots div.left-box:hover {
+  -webkit-transform: scale(1.1);
+  -ms-transform: scale(1.1);
+  transform: scale(1.1);
+}
+
+section.AllBots div.left-box p {
+  position: absolute;
+  top: -100px;
+  left: 6%;
+  opacity: 0.5;
+  text-align: center;
+  text-transform: capitalize;
+  line-height: 25px;
+}
+
+section.AllBots div.right-box {
+  width: 100%;
+  height: 100%;
+  padding: 20px;
+  border: 2px solid #D1462F;
+  border-radius: 16px;
+  text-align: center;
+  margin-bottom: 100px;
+}
+
+section.AllBots div.right-box h2 {
+  font-size: 30px;
+  color: #171738;
+  font-family: "Rubik Vinyl", serif;
+  font-weight: 700;
+  line-height: 25px;
+}
+
+section.AllBots div.right-box p {
+  margin-top: 20px;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 25px;
+  color: #3C153B;
+  letter-spacing: 1px;
+}
+
+section.search {
+  width: 100%;
+  background-color: #fff;
+  margin: 100px 0px;
+}
+
+section.search h6 {
+  font-size: 35px;
+  text-align: center;
+  margin-bottom: 50px;
+  font-weight: 800;
+  color: #EA2B1F;
+}
+
+section.search ul {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  justify-content: start;
+  gap: 15px;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  margin-bottom: 320px;
+}
+
+section.search ul li {
+  overflow-y: hidden;
+}
+
+section.search ul li a {
+  font-size: 20px;
+  color: black;
+  cursor: pointer;
+}
+
+section.search ul li a::after {
+  content: '';
+  display: block;
+  width: 100%;
+  height: 2px;
+  -webkit-transform: translateY(50px);
+  -ms-transform: translateY(50px);
+  transform: translateY(50px);
+  background-color: #3C153B;
+}
+
+section.search ul li a::before {
+  content: '';
+  display: block;
+  width: 100%;
+  height: 2px;
+  -webkit-transform: translateY(-50px);
+  -ms-transform: translateY(-50px);
+  transform: translateY(-50px);
+  background-color: #3C153B;
+}
+
+section.search ul li a:hover::after {
+  -webkit-transition: 0.5s all;
+  -o-transition: 0.5s all;
+  transition: 0.5s all;
+  -webkit-transform: translateY(0);
+  -ms-transform: translateY(0);
+  transform: translateY(0);
+}
+
+section.search ul li a:hover::before {
+  -webkit-transition: 0.5s all;
+  -o-transition: 0.5s all;
+  transition: 0.5s all;
+  -webkit-transform: translateY(0);
+  -ms-transform: translateY(0);
+  transform: translateY(0);
+}
+
+section.search div.search-box2 {
+  width: 100%;
+  background-color: #fff;
+  position: relative;
+}
+
+section.search div.search-box2 i {
+  position: absolute;
+  top: 15px;
+  right: 30px;
+  font-size: 25px;
+  color: black;
+  cursor: pointer;
+}
+
+section.search div.search-box2 input {
+  width: 100%;
+  padding: 20px 0px;
+  padding-left: 10px;
+  border-radius: 20px;
+  background-color: transparent;
+  border: 2px solid #2E4052;
+}
+
+section.search div.search-box2 input::-webkit-input-placeholder {
+  font-size: 16px;
+  font-weight: 500;
+  color: black;
+}
+
+section.search div.search-box2 input::-moz-placeholder {
+  font-size: 16px;
+  font-weight: 500;
+  color: black;
+}
+
+section.search div.search-box2 input:-ms-input-placeholder {
+  font-size: 16px;
+  font-weight: 500;
+  color: black;
+}
+
+section.search div.search-box2 input::-ms-input-placeholder {
+  font-size: 16px;
+  font-weight: 500;
+  color: black;
+}
+
+section.search div.search-box2 input::placeholder {
+  font-size: 16px;
+  font-weight: 500;
+  color: black;
+}
+
+section.search div.search-box2 .All-Bots-Search {
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  margin-top: 40px;
+}
+
+section.search div.search-box2 .All-Bots-Search p {
+  cursor: pointer;
+  display: none;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  -o-object-fit: cover;
+  object-fit: cover;
+}
+
+body {
+  font-family: 'Raleway', sans-serif;
+  scroll-behavior: smooth;
+  -webkit-transition: 2s;
+  -o-transition: 2s;
+  transition: 2s;
+  overflow-y: hidden;
+}
+
+.hide {
+  display: none;
+}
+
+.preloader {
+  width: 100%;
+  height: 100%;
+  background-color: black;
+  position: fixed;
+  top: 0;
+  left: 0;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  z-index: 111;
+}
+
+@media (max-width: 1200px) {
+  header nav h1 {
+    font-size: 25px;
+    margin-bottom: 30px;
+  }
+
+  section.search .search-box ul {
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    margin-bottom: 50px;
+  }
+
+  section.search .search-box ul li a {
+    margin-bottom: 10px;
+    font-size: 18px;
+  }
+
+  section.search .search-box ul li a:hover {
+    color: crimson;
+    font-weight: 700;
+  }
+
+  section.AllBots h1 {
+    font-size: 25px;
+  }
+
+  section.AllBots div.left-box {
+    height: 40%;
+    width: 40%;
+    margin: 80px auto;
+  }
+
+  section.AllBots div.right-box p {
+    font-size: 15px;
+    text-align: center;
+  }
+}
+
+@media (max-width: 991px) {
+  header nav {
+    text-align: center;
+  }
+
+  header nav h1 {
+    margin-bottom: 40px;
+    font-size: 25px;
+    text-align: center;
+  }
+
+  header nav button {
+    bottom: 10px;
+    right: 10px;
+    width: 40px;
+    height: 40px;
+    font-size: 15px;
+  }
+
+  section.search .search-box ul {
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    margin-bottom: 50px;
+  }
+
+  section.search .search-box ul li a {
+    margin-bottom: 10px;
+    font-size: 18px;
+  }
+
+  section.search .search-box ul li a:hover {
+    color: crimson;
+    font-weight: 700;
+  }
+
+  section.AllBots h1 {
+    font-size: 25px;
+  }
+
+  section.AllBots div.left-box {
+    height: 40%;
+    width: 40%;
+    margin: 80px auto;
+  }
+
+  section.AllBots div.right-box p {
+    font-size: 15px;
+    text-align: justify;
+  }
+}
+
+@media (max-width: 768px) {
+  header nav {
+    text-align: center;
+  }
+
+  header nav h1 {
+    margin-bottom: 40px;
+    font-size: 20px;
+    text-align: center;
+  }
+
+  header nav button {
+    bottom: 10px;
+    right: 10px;
+    width: 40px;
+    height: 40px;
+    font-size: 15px;
+  }
+
+  section.search h6 {
+    font-size: 20px;
+    margin-bottom: 30px;
+  }
+
+  section.search .search-box ul li a {
+    font-size: 15px;
+  }
+
+  section.search div.search-box2 input {
+    width: 80%;
+  }
+
+  .All-Bots-Search {
+    margin: 0;
+  }
+
+  section.AllBots h1 {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 576px) {
+  section.search .search-box ul {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    margin: 20px;
+  }
+
+  section.search div.search-box2 input {
+    width: 100%;
+  }
+
+  section.search div.search-box2 input::-webkit-input-placeholder {
+    font-size: 12px;
+    font-weight: 700;
+  }
+
+  section.search div.search-box2 input::-moz-placeholder {
+    font-size: 12px;
+    font-weight: 700;
+  }
+
+  section.search div.search-box2 input:-ms-input-placeholder {
+    font-size: 12px;
+    font-weight: 700;
+  }
+
+  section.search div.search-box2 input::-ms-input-placeholder {
+    font-size: 12px;
+    font-weight: 700;
+  }
+
+  section.search div.search-box2 input::placeholder {
+    font-size: 12px;
+    font-weight: 700;
+  }
+
+  section.search div.search-box2 i {
+    display: none;
+  }
+
+  main div.center-info h2 {
+    font-size: 16px;
+  }
+
+  main div.center-info p {
+    font-size: 14px;
+  }
+
+  main div.murojat h3 {
+    font-size: 16px;
+  }
+
+  section.AllBots div.left-box p {
+    font-size: 11px;
+  }
+
+  section.AllBots div.right-box h2 {
+    font-size: 20px;
+  }
+
+  section.AllBots div.right-box p {
+    font-size: 14px;
+    word-spacing: 0;
+    letter-spacing: 0;
+  }
+}
